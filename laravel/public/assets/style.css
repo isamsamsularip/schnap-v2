@@ -1,0 +1,173 @@
+:root {
+	/* green */
+	--primary: rgb(1,104,170);
+	--secondary: #F7C204;
+	--accent: #00bfa5;
+}
+
+body {
+	color: #404040;
+	background: #404040;
+}
+
+input:focus,
+textarea:focus,
+button:focus,
+select:focus {
+	outline: none;
+	box-shadow: none;
+}
+
+.color-label {
+    display: inline-block;
+    height: 20px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: opacity 0.2s ease-in-out;
+    opacity: 0.5;
+}
+
+/* Add shadow when selected */
+input[type="radio"]:checked + .color-label {
+    opacity: 1;
+    border: 2px solid #4a4a4a;
+}
+input[type="checkbox"]:checked + .color-label {
+    opacity: 1;
+    border: 2px solid #4a4a4a;
+}
+
+.cursor-pointer{
+	cursor: pointer;
+}
+
+nav {
+	height: 100vh;
+	background: #1B8655;
+	width: 10px;
+	transition: all 0.3s ease-in-out;
+	overflow: hidden;
+	padding-top: 90px;
+	position: relative;
+}
+
+nav.active {
+	width: 160px;
+}
+
+nav li,
+nav form *{
+	text-align: center;
+	font-size: 12px;
+	letter-spacing: 1.5px;
+}
+
+nav > div {
+	text-align: center;
+	height: 50px;
+	width: 70px;
+	overflow: hidden;
+	background: white;
+	padding: 0px;
+	z-index: 100;
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	cursor: pointer;
+	transition: all 0.3s ease-in-out;
+}
+
+nav > div img {
+	height: 50px;
+	opacity: 0;
+	transition: all 0.3s ease-in-out;
+}
+
+nav.active > div {
+	height: 70px;
+	border-radius: 50px;
+	padding: 10px;
+	opacity: 1;
+	background: white;
+	left: 35px;
+	top: 12px;
+}
+
+nav.active > div img {
+	opacity: 1;
+}
+
+nav .nav-link {
+	color: #1B8655;
+	margin-bottom: 8px;
+	text-transform: uppercase;
+}
+
+nav.active .nav-link {
+	color: #fff;
+}
+
+thead {
+	background-color: #0168AA;
+	color: #fff;
+	text-transform: uppercase;
+}
+
+a {
+	color: #EE1A26;
+	text-decoration: none;
+}
+
+.text-smaller {
+    font-size: 10px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    :root {
+         scroll-behavior: auto !important; 
+    }
+}
+
+.main-title {
+	position: relative;
+	height: 50px;
+	padding-left: 1.5rem;
+	background: white;
+	box-shadow: 1px 1px 16px rgba(0, 0, 0, 0.1);
+	z-index: 99;
+	letter-spacing: 1px;
+}
+
+.main-title h1 {
+	line-height: 50px;
+	font-size: 24px;
+}
+
+.scroll-box {
+	overflow-y: scroll;
+	overflow-x: hidden;
+	position: relative;
+	height: calc(100vh - 50px);
+}
+
+.no-container {
+	background: #fff;
+}
+
+.btn-group,
+.input-group {
+	background: white;
+}
+
+.btn-outline-secondary,
+.border-secondary {
+    border-color: #ddd !important;
+    color: #000;
+}
+
+.btn-outline-secondary:hover,
+.btn-outline-secondary.active {
+	background: #ddd !important;
+    color: #000 !important;
+}
